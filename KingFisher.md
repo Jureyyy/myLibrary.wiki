@@ -17,6 +17,3 @@
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md
